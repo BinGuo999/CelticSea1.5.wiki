@@ -1,0 +1,1 @@
+Documentation for the Celtic Sea NEMO model configuration.
