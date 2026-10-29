@@ -12,7 +12,7 @@ Here, we provide an automated deployment script alongside a brief explanation of
 **Introduction of CS1.5 NEMO model**
 
 
-To downscale future climate projections in the coastal ocean, we are developing a regional NEMO–ERSEM configuration for the Celtic Sea, capable of long-term ocean–biogeochemical simulations. The model is computationally efficient, requiring approximately 25 minutes of wall-clock time on 4 Cirrus nodes to complete 1-year of full-forced simulation.
+To downscale future climate projections in the coastal ocean, we are developing a regional NEMO–ERSEM configuration for the Celtic Sea, capable of long-term ocean–biogeochemical simulations. The model is computationally efficient, requiring approximately 1 hour and 40 mins of wall-clock time on 4 Cirrus nodes to complete 1-year of full-forced simulation.
 
 
 **Key features of Celtic sea NEMO-ERSEM model:**
