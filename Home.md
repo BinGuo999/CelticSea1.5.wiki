@@ -18,4 +18,4 @@ For example:
 export gituhb_download=/epccfs/n01/n01/binguo/github_binguo999/CelticSea1.5-main
 ```
 
-`gituhb_download` is the source repository location. `WORK` and `REPO` determine the separate build directory. Step 4 reads `gituhb_download` from `1.make_path.sh`.
+`gituhb_download` is the source repository location. `WDIR` sets the separate build and run directory. Step 4 reads `gituhb_download` from `1.make_path.sh`.
